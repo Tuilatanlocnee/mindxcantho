@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="675" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#F5F5F5"/>
+      <stop offset="100%" stop-color="#FFF3E0"/>
+    </linearGradient>
+    <linearGradient id="redGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E53935"/>
+      <stop offset="100%" stop-color="#C62828"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bgGrad)"/>
+  <g opacity="0.22" stroke="#171717" stroke-width="1">
+    <path d="M0 90H1200M0 180H1200M0 270H1200M0 360H1200M0 450H1200M0 540H1200"/>
+    <path d="M120 0V675M240 0V675M360 0V675M480 0V675M600 0V675M720 0V675M840 0V675M960 0V675M1080 0V675"/>
+  </g>
+  <circle cx="1010" cy="140" r="220" fill="#FF8A00" fill-opacity="0.12"/>
+  <circle cx="670" cy="540" r="180" fill="#E53935" fill-opacity="0.09"/>
+
+  <!-- Modern Classroom Backdrop -->
+  <rect x="460" y="68" width="670" height="500" rx="28" fill="#FFFFFF" stroke="#E5E5E5" stroke-width="2"/>
+  <rect x="492" y="98" width="606" height="36" rx="10" fill="#F5F5F5"/>
+  <circle cx="516" cy="116" r="6" fill="#E53935"/>
+  <circle cx="538" cy="116" r="6" fill="#FF8A00"/>
+  <circle cx="560" cy="116" r="6" fill="#171717" fill-opacity="0.25"/>
+  <text x="586" y="121" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#171717">MindX Lab — Robotics • Coding • Digital Art</text>
+
+  <!-- Card 1: Coding Laptop -->
+  <g transform="translate(505,165)">
+    <rect width="265" height="205" rx="20" fill="#171717"/>
+    <rect x="16" y="18" width="233" height="142" rx="10" fill="#262626"/>
+    <!-- Code & Blocks -->
+    <rect x="28" y="34" width="90" height="14" rx="7" fill="#E53935"/>
+    <rect x="28" y="58" width="142" height="14" rx="7" fill="#FF8A00"/>
+    <rect x="46" y="82" width="120" height="14" rx="7" fill="#FFFFFF" fill-opacity="0.85"/>
+    <rect x="46" y="106" width="88" height="14" rx="7" fill="#FF8A00" fill-opacity="0.75"/>
+    <rect x="28" y="130" width="175" height="12" rx="6" fill="#FFFFFF" fill-opacity="0.4"/>
+    <!-- Mini Student Avatar + Keyboard Base -->
+    <circle cx="212" cy="52" r="20" fill="#E53935"/>
+    <path d="M202 52L210 60L223 44" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="-12" y="168" width="289" height="22" rx="10" fill="#D4D4D4"/>
+  </g>
+
+  <!-- Card 2: Robotics Rover -->
+  <g transform="translate(805,155)">
+    <rect width="290" height="220" rx="20" fill="#F5F5F5" stroke="#E5E5E5" stroke-width="2"/>
+    <text x="20" y="34" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#E53935">ROBOTICS KIT</text>
+    <!-- Robot Rover -->
+    <rect x="65" y="96" width="160" height="58" rx="14" fill="url(#redGrad)"/>
+    <rect x="92" y="62" width="106" height="38" rx="10" fill="#171717"/>
+    <!-- Ultrasonic Eyes -->
+    <circle cx="122" cy="81" r="10" fill="#FFFFFF"/>
+    <circle cx="122" cy="81" r="5" fill="#FF8A00"/>
+    <circle cx="168" cy="81" r="10" fill="#FFFFFF"/>
+    <circle cx="168" cy="81" r="5" fill="#FF8A00"/>
+    <!-- Antenna & Wheels -->
+    <line x1="145" y1="62" x2="145" y2="44" stroke="#FF8A00" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="145" cy="40" r="6" fill="#FF8A00"/>
+    <circle cx="96" cy="164" r="24" fill="#171717"/>
+    <circle cx="96" cy="164" r="10" fill="#FF8A00"/>
+    <circle cx="194" cy="164" r="24" fill="#171717"/>
+    <circle cx="194" cy="164" r="10" fill="#FF8A00"/>
+  </g>
+
+  <!-- Card 3: Digital Art Tablet -->
+  <g transform="translate(505,392)">
+    <rect width="590" height="148" rx="20" fill="#FFF8F0" stroke="#FFE0B2" stroke-width="2"/>
+    <rect x="24" y="20" width="215" height="108" rx="14" fill="#FFFFFF" stroke="#171717" stroke-width="3"/>
+    <circle cx="88" cy="74" r="28" fill="#FF8A00" fill-opacity="0.25"/>
+    <path d="M58 98C78 62 110 58 140 88C164 68 186 64 214 96" stroke="#E53935" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="176" cy="48" r="11" fill="#FF8A00"/>
+    <!-- Stylus -->
+    <path d="M225 46L265 16L275 26L235 56Z" fill="#171717"/>
+    <!-- Text Info -->
+    <text x="295" y="54" font-family="Arial, sans-serif" font-size="18" font-weight="800" fill="#171717">Thực hành &amp; Sáng tạo Sản phẩm thật</text>
+    <text x="295" y="84" font-family="Arial, sans-serif" font-size="14" fill="#525252">Học viên tự tay lắp ráp robot, lập trình game, ứng dụng &amp; vẽ kỹ thuật số</text>
+    <rect x="295" y="102" width="110" height="24" rx="12" fill="#E53935"/>
+    <text x="315" y="118" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">ROBOTICS</text>
+    <rect x="415" y="102" width="96" height="24" rx="12" fill="#171717"/>
+    <text x="438" y="118" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">CODING</text>
+    <rect x="521" y="102" width="110" height="24" rx="12" fill="#FF8A00"/>
+    <text x="537" y="118" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">DIGITAL ART</text>
+  </g>
+</svg>

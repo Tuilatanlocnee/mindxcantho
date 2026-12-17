@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <rect width="640" height="400" fill="#F5F5F5"/>
+  <circle cx="540" cy="70" r="110" fill="#E53935" fill-opacity="0.1"/>
+  <rect x="70" y="65" width="500" height="270" rx="24" fill="#FFFFFF" stroke="#E5E5E5" stroke-width="2"/>
+  <rect x="200" y="160" width="240" height="78" rx="18" fill="#E53935"/>
+  <rect x="242" y="106" width="156" height="54" rx="12" fill="#171717"/>
+  <circle cx="288" cy="133" r="13" fill="#FFFFFF"/><circle cx="288" cy="133" r="6" fill="#FF8A00"/>
+  <circle cx="352" cy="133" r="13" fill="#FFFFFF"/><circle cx="352" cy="133" r="6" fill="#FF8A00"/>
+  <circle cx="245" cy="252" r="28" fill="#171717"/><circle cx="245" cy="252" r="11" fill="#FF8A00"/>
+  <circle cx="395" cy="252" r="28" fill="#171717"/><circle cx="395" cy="252" r="11" fill="#FF8A00"/>
+  <rect x="112" y="100" width="60" height="14" rx="7" fill="#FF8A00"/>
+  <rect x="112" y="124" width="44" height="10" rx="5" fill="#171717" fill-opacity="0.25"/>
+  <rect x="468" y="100" width="64" height="14" rx="7" fill="#E53935"/>
+  <rect x="468" y="124" width="52" height="10" rx="5" fill="#171717" fill-opacity="0.25"/>
+  <text x="320" y="310" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="800" fill="#171717">ROBOTICS — CẢM BIẾN &amp; TỰ ĐỘNG HÓA</text>
+</svg>

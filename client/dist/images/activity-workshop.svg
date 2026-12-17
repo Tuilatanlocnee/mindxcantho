@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <rect width="640" height="400" fill="#F5F5F5"/>
+  <rect x="44" y="44" width="552" height="312" rx="24" fill="#FFFFFF" stroke="#E5E5E5" stroke-width="2"/>
+  <rect x="78" y="78" width="220" height="160" rx="18" fill="#FFF3E0"/>
+  <circle cx="145" cy="140" r="24" fill="#E53935"/>
+  <circle cx="220" cy="140" r="24" fill="#FF8A00"/>
+  <rect x="112" y="176" width="152" height="36" rx="12" fill="#171717"/>
+  <rect x="326" y="78" width="236" height="160" rx="18" fill="#171717"/>
+  <rect x="352" y="106" width="140" height="18" rx="9" fill="#E53935"/>
+  <rect x="352" y="138" width="180" height="14" rx="7" fill="#FFFFFF" fill-opacity="0.75"/>
+  <rect x="352" y="166" width="150" height="14" rx="7" fill="#FF8A00"/>
+  <text x="320" y="302" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="800" fill="#171717">WORKSHOP &amp; DEMO DAY — MINDX CẦN THƠ</text>
+</svg>

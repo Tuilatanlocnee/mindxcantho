@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <rect width="640" height="400" fill="#FFF8F0"/>
+  <rect x="64" y="54" width="512" height="292" rx="22" fill="#FFFFFF" stroke="#FFE0B2" stroke-width="2"/>
+  <circle cx="205" cy="175" r="64" fill="#FF8A00" fill-opacity="0.22"/>
+  <rect x="170" y="135" width="76" height="76" rx="16" fill="#E53935" fill-opacity="0.88"/>
+  <polygon points="325,115 390,225 260,225" fill="#FF8A00"/>
+  <circle cx="458" cy="170" r="46" fill="#171717"/>
+  <circle cx="458" cy="170" r="20" fill="#FFFFFF"/>
+  <text x="320" y="310" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="800" fill="#171717">VISUAL THINKING — TƯ DUY HÌNH KHỐI &amp; BỐ CỤC</text>
+</svg>

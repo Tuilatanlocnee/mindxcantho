@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <rect width="640" height="400" fill="#F5F5F5"/>
+  <rect x="64" y="54" width="512" height="292" rx="22" fill="#171717"/>
+  <rect x="96" y="84" width="210" height="184" rx="16" fill="#262626"/>
+  <circle cx="201" cy="150" r="34" fill="#FF8A00"/>
+  <rect x="166" y="190" width="70" height="48" rx="14" fill="#E53935"/>
+  <rect x="330" y="84" width="214" height="84" rx="14" fill="#FFFFFF"/>
+  <rect x="350" y="104" width="60" height="44" rx="8" fill="#E53935"/>
+  <rect x="424" y="104" width="60" height="44" rx="8" fill="#FF8A00"/>
+  <rect x="330" y="184" width="214" height="84" rx="14" fill="#262626"/>
+  <circle cx="380" cy="226" r="18" fill="#FF8A00"/>
+  <circle cx="436" cy="226" r="18" fill="#E53935"/>
+  <circle cx="492" cy="226" r="18" fill="#FFFFFF"/>
+  <text x="320" y="314" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">GAME ART — TẠO HÌNH NHÂN VẬT &amp; CONCEPT</text>
+</svg>
